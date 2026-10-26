@@ -1,4 +1,4 @@
-# Cruise Line Supply | Brand Asset Placeholder
+# Cruise Line Supply
 
 Bu repo şu anda yalnızca bu README dosyasını içerir. Logo görseli, düzenlenebilir tasarım dosyası veya uygulama kaynak kodu bulunmaz.
 
